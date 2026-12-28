@@ -1,9 +1,9 @@
-version: "1.0"
 info:
   model: int-scaffold
 packages:
-- name: TestExtProject
+- gitBranch: release/1.0.0
   gitServerName: PT
   gitUrl: https://github.com/Pratibha0224
   gitUsername: Pratibha0224
-  gitBranch: main
+  name: TestExtProject
+version: 1.0.0
