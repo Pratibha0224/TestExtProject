@@ -12,12 +12,13 @@
       <number name="createdDate" type="Long">1798439063402</number>
       <value name="lastModifiedBy">Pratibha Tiwari</value>
       <value name="lastModifiedByUserId">54b695bc4f824a1d87e455fea43ba429</value>
-      <number name="lastModifiedDate" type="Long">1798439063402</number>
+      <number name="lastModifiedDate" type="Long">1798439113491</number>
     </record>
     <value name="createdBy">Pratibha.Tiwari@ibm.com</value>
     <value name="createdDate">2026-12-28T06:24:23.256661020Z</value>
     <value name="modifiedBy">Pratibha.Tiwari@ibm.com</value>
-    <value name="lastModifiedDate">2026-12-28T06:24:23.900085520Z</value>
+    <value name="lastModifiedDate">2026-12-28T06:25:13.653933461Z</value>
+    <value name="isPrivate">false</value>
   </record>
   <value name="is_public">true</value>
   <null name="sourceUri"/>
@@ -25,8 +26,7 @@
   <Boolean name="modifiable">true</Boolean>
   <record name="generalInfo" javaclass="com.wm.util.Values">
     <value name="specVersion">2.0</value>
-    <value name="hostName">localhost:443</value>
-    <value name="basePath">/rad/project.testext.rad:asfsd</value>
+    <value name="hostName">localhost</value>
     <array name="schemes" type="value" depth="1">
       <value>https</value>
     </array>
@@ -38,7 +38,7 @@
     </array>
   </record>
   <record name="appInfo" javaclass="com.wm.util.Values">
-    <value name="appVersion">1.0</value>
+    <value name="appVersion">2.0</value>
     <null name="title"/>
     <null name="termsOfService"/>
     <record name="contact" javaclass="com.wm.util.Values">
